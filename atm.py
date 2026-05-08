@@ -22,7 +22,7 @@ def withdraw(amount):
         print(f"{amount}₮ withdrawn successfully!")
 
 def show_history():
-    print("\n=== Transaction History ===")
+    print("\n Transaction History ")
     
     if len(history) == 0:
         print("No transactions yet!")
@@ -36,7 +36,7 @@ while True:
     print("2. Deposit")
     print("3. Withdraw")
     print("4. Exit")
-    print("5. Transaction Historyyyy")
+    print("5. Transaction History")
 
     choice = input("Choose option: ")
 
